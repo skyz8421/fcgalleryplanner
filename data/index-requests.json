@@ -103,19 +103,29 @@
         "channel": "owned_opencli_logged_in_chrome",
         "evidence": "_daily/routine/2026-10-24/gsc-fallback-queue.json",
         "screenshot": "_daily/routine/2026-10-24/gsc-changed-levels-2.png"
+      },
+      {
+        "at": "2026-11-28T23:11:19.786Z",
+        "status": "outcome_unconfirmed",
+        "requested": false,
+        "channel": "owned_opencli_logged_in_chrome",
+        "evidence": "_daily/routine/2026-11-29/gsc-final-receipts.json",
+        "screenshot": "_daily/routine/2026-11-29/gsc-final-request-0.png"
       }
     ],
     "inspectedAt": "2026-10-30T23:05:43.868157+00:00",
     "indexed": true,
     "screenshot": "_daily/routine/2026-10-24/gsc-changed-levels-2.png",
     "requestedAt": "2026-10-23T23:18:43.676Z",
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "lastCrawlTime": "2026-11-26T17:17:51Z",
     "googleCanonical": "https://fcgallery.wiki/",
     "userCanonical": "https://fcgallery.wiki/",
     "requestInspectionEvidence": "_daily/routine/2026-10-20/gsc-fallback-queue.json",
     "requestInspectedAt": "2026-10-23T02:04:43.317Z",
-    "inspectionCheckedAt": "2026-11-27T23:07:52.077719+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:01:26.082347+00:00",
+    "lastAttemptAt": "2026-11-28T23:11:19.786Z",
+    "lastAttemptStatus": "outcome_unconfirmed"
   },
   "https://fcgallery.wiki/gallery-score-calculator/": {
     "status": "requested",
@@ -137,21 +147,21 @@
       }
     ],
     "lastCrawlTime": "2026-11-17T20:23:15Z",
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "googleCanonical": "https://fcgallery.wiki/gallery-score-calculator/",
     "userCanonical": "https://fcgallery.wiki/gallery-score-calculator/",
-    "inspectionCheckedAt": "2026-11-27T23:07:59.601124+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:01:33.577335+00:00"
   },
   "https://fcgallery.wiki/gallery-levels/": {
     "status": "requested",
     "inspection": "Submitted and indexed",
     "requested": true,
     "inspectedAt": "2026-10-30T23:06:00.882869+00:00",
-    "evidence": "_daily/routine/2026-10-24/gsc-fallback-queue.json",
+    "evidence": "_daily/routine/2026-11-29/gsc-real-receipts.json",
     "indexed": true,
-    "screenshot": "_daily/routine/2026-10-24/gsc-changed-levels-3.png",
-    "attemptedAt": "2026-10-23T23:19:56.672Z",
-    "requestedAt": "2026-10-23T23:19:56.672Z",
+    "screenshot": "_daily/routine/2026-11-29/gsc-request-0.png",
+    "attemptedAt": "2026-11-28T23:06:38.223Z",
+    "requestedAt": "2026-11-28T23:06:38.223Z",
     "attempts": [
       {
         "at": "2026-10-06T23:24:26Z",
@@ -220,19 +230,36 @@
         "requested": false,
         "channel": "dedicated_gsc_profile",
         "evidence": "_daily/routine/2026-11-28/gsc-post-release.log"
+      },
+      {
+        "at": "2026-11-28T23:02:10Z",
+        "status": "not_signed_in",
+        "requested": false,
+        "channel": "dedicated_gsc_profile",
+        "evidence": "_daily/routine/2026-11-29/gsc-request.log"
+      },
+      {
+        "at": "2026-11-28T23:06:38.223Z",
+        "status": "requested",
+        "requested": true,
+        "channel": "owned_opencli_logged_in_chrome",
+        "evidence": "_daily/routine/2026-11-29/gsc-real-receipts.json",
+        "screenshot": "_daily/routine/2026-11-29/gsc-request-0.png"
       }
     ],
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "lastCrawlTime": "2026-11-24T22:21:30Z",
     "googleCanonical": "https://fcgallery.wiki/gallery-levels/",
     "userCanonical": "https://fcgallery.wiki/gallery-levels/",
-    "requestInspectionEvidence": "_daily/routine/2026-10-19/gsc-fallback-queue.json",
-    "requestInspectedAt": "2026-10-23T02:06:25.316Z",
-    "inspectionCheckedAt": "2026-11-27T23:08:07.618970+00:00"
+    "requestInspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
+    "requestInspectedAt": "2026-11-28T23:01:41.269556+00:00",
+    "inspectionCheckedAt": "2026-11-28T23:01:41.269556+00:00",
+    "lastAttemptAt": "2026-11-28T23:06:38.223Z",
+    "lastAttemptStatus": "requested"
   },
   "https://fcgallery.wiki/first-owner-bonus/": {
     "status": "requested",
-    "inspection": "Discovered - currently not indexed",
+    "inspection": "URL is unknown to Google",
     "requested": true,
     "inspectedAt": "2026-10-30T23:06:09.556381+00:00",
     "evidence": "_daily/routine/2026-10-13/gsc-fallback-queue.json",
@@ -257,9 +284,9 @@
         "screenshot": "_daily/routine/2026-10-13/gsc-fallback-rest-2.png"
       }
     ],
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "requestedAt": "2026-10-12T23:18:58.787Z",
-    "inspectionCheckedAt": "2026-11-27T23:08:15.218163+00:00",
+    "inspectionCheckedAt": "2026-11-28T23:01:48.771057+00:00",
     "lastCrawlTime": null
   },
   "https://fcgallery.wiki/gallery-guide/": {
@@ -270,7 +297,7 @@
     "evidence": "_daily/routine/2026-10-23/gsc-fallback-queue.json",
     "lastSkippedAt": "2026-10-06T23:25:10Z",
     "indexed": true,
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "attempts": [
       {
         "at": "2026-10-10T23:20:51Z",
@@ -395,6 +422,21 @@
         "requested": false,
         "channel": "dedicated_gsc_profile",
         "evidence": "_daily/routine/2026-11-28/gsc-request.log"
+      },
+      {
+        "at": "2026-11-28T23:06:38.662Z",
+        "status": "outcome_unconfirmed",
+        "requested": false,
+        "channel": "owned_opencli_logged_in_chrome",
+        "evidence": "_daily/routine/2026-11-29/gsc-real-receipts.json",
+        "screenshot": "_daily/routine/2026-11-29/gsc-request-1.png"
+      },
+      {
+        "at": "2026-11-28T23:10:03.940Z",
+        "status": "outcome_unconfirmed",
+        "requested": false,
+        "channel": "owned_opencli_logged_in_chrome",
+        "evidence": "_daily/routine/2026-11-29/gsc-rest-receipts.json"
       }
     ],
     "attemptedAt": "2026-10-23T02:05:34.549Z",
@@ -405,7 +447,9 @@
     "screenshot": "_daily/routine/2026-10-23/gsc-changed-levels-3.png",
     "requestInspectionEvidence": "_daily/routine/2026-10-20/gsc-fallback-queue.json",
     "requestInspectedAt": "2026-10-23T02:05:34.316Z",
-    "inspectionCheckedAt": "2026-11-27T23:08:22.710678+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:01:56.699185+00:00",
+    "lastAttemptAt": "2026-11-28T23:10:03.940Z",
+    "lastAttemptStatus": "outcome_unconfirmed"
   },
   "https://fcgallery.wiki/sources/": {
     "inspection": "Submitted and indexed",
@@ -415,7 +459,7 @@
     "status": "requested",
     "lastSkippedAt": "2026-10-06T23:25:10Z",
     "indexed": true,
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "attempts": [
       {
         "at": "2026-10-12T23:20:00.778Z",
@@ -464,6 +508,14 @@
         "channel": "owned_opencli_logged_in_chrome",
         "evidence": "_daily/routine/2026-10-24/gsc-fallback-queue.json",
         "screenshot": "_daily/routine/2026-10-24/gsc-changed-levels-1.png"
+      },
+      {
+        "at": "2026-11-28T23:13:42.090Z",
+        "status": "outcome_unconfirmed",
+        "requested": false,
+        "channel": "owned_opencli_logged_in_chrome",
+        "evidence": "_daily/routine/2026-11-29/gsc-final-receipts.json",
+        "screenshot": "_daily/routine/2026-11-29/gsc-final-request-1.png"
       }
     ],
     "attemptedAt": "2026-10-23T23:17:29.711Z",
@@ -474,17 +526,19 @@
     "lastCrawlTime": "2026-11-16T20:05:02Z",
     "googleCanonical": "https://fcgallery.wiki/sources/",
     "userCanonical": "https://fcgallery.wiki/sources/",
-    "inspectionCheckedAt": "2026-11-27T23:08:30.631172+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:02:04.408747+00:00",
+    "lastAttemptAt": "2026-11-28T23:13:42.090Z",
+    "lastAttemptStatus": "outcome_unconfirmed"
   },
   "https://fcgallery.wiki/about/": {
-    "inspection": "Discovered - currently not indexed",
+    "inspection": "URL is unknown to Google",
     "inspectedAt": "2026-10-30T23:06:33.274163+00:00",
     "evidence": "_daily/routine/2026-10-13/gsc-fallback-queue.json",
     "requested": true,
     "status": "requested",
     "lastSkippedAt": "2026-10-06T23:25:10Z",
     "indexed": false,
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "attempts": [
       {
         "at": "2026-10-12T23:20:51.783Z",
@@ -497,7 +551,7 @@
     ],
     "attemptedAt": "2026-10-12T23:20:51.783Z",
     "requestedAt": "2026-10-12T23:20:51.783Z",
-    "inspectionCheckedAt": "2026-11-27T23:08:38.368335+00:00",
+    "inspectionCheckedAt": "2026-11-28T23:02:12.101392+00:00",
     "lastCrawlTime": null
   },
   "https://fcgallery.wiki/contact/": {
@@ -508,7 +562,7 @@
     "status": "requested",
     "lastSkippedAt": "2026-10-06T23:25:10Z",
     "indexed": true,
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "attempts": [
       {
         "at": "2026-10-12T23:23:43.783Z",
@@ -543,7 +597,7 @@
     "lastCrawlTime": "2026-11-16T22:35:03Z",
     "googleCanonical": "https://fcgallery.wiki/contact/",
     "userCanonical": "https://fcgallery.wiki/contact/",
-    "inspectionCheckedAt": "2026-11-27T23:08:45.824025+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:02:19.524900+00:00"
   },
   "https://fcgallery.wiki/privacy/": {
     "inspection": "Submitted and indexed",
@@ -565,10 +619,10 @@
       }
     ],
     "lastCrawlTime": "2026-11-26T09:23:45Z",
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "googleCanonical": "https://fcgallery.wiki/privacy/",
     "userCanonical": "https://fcgallery.wiki/privacy/",
-    "inspectionCheckedAt": "2026-11-27T23:08:53.593050+00:00"
+    "inspectionCheckedAt": "2026-11-28T23:02:27.318755+00:00"
   },
   "https://fcgallery.wiki/terms/": {
     "inspection": "Discovered - currently not indexed",
@@ -578,7 +632,7 @@
     "status": "requested",
     "lastSkippedAt": "2026-10-06T23:25:10Z",
     "indexed": false,
-    "inspectionEvidence": "_daily/routine/2026-11-28/inspection.json",
+    "inspectionEvidence": "_daily/routine/2026-11-29/inspection.json",
     "attempts": [
       {
         "at": "2026-10-13T23:05:26.592Z",
@@ -602,7 +656,7 @@
     "requestInspectedAt": "2026-10-14T23:14:27.330Z",
     "requestedAt": "2026-10-14T23:14:38.336Z",
     "screenshot": "_daily/routine/2026-10-15/gsc-fallback-rest-2.png",
-    "inspectionCheckedAt": "2026-11-27T23:09:01.009957+00:00",
+    "inspectionCheckedAt": "2026-11-28T23:02:34.855002+00:00",
     "lastCrawlTime": null
   },
   "/privacy/": "2026-10-07",

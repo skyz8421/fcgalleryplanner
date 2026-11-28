@@ -3,13 +3,12 @@
   "pendingUrls": [
     "https://fcgallery.wiki/gallery-guide/",
     "https://fcgallery.wiki/",
-    "https://fcgallery.wiki/sources/",
-    "https://fcgallery.wiki/gallery-levels/"
+    "https://fcgallery.wiki/sources/"
   ],
-  "lastOutcome": "Nov28 post-release four URLs inspected200; levels request stopped not_signed_in, submitted0 accepted0; other3 not attempted in post-release batch. Earlier guide attempt also not_signed_in. Preserve historical receipts; new currency content indexing unverified.",
+  "lastOutcome": "Nov29 real Chrome: levels recrawl request accepted; guide/home/sources outcomes unconfirmed after bounded UI attempts (guide retry read timeout). Three URLs retained; latest content indexing unverified.",
   "lastQuotaObservedAt": "2026-10-12T23:24:05.699102+00:00",
-  "sourceEvidence": "_daily/routine/2026-11-28/gsc-post-release.log",
-  "lastAttemptAt": "2026-11-27T23:14:02.182984+00:00",
+  "sourceEvidence": "_daily/routine/2026-11-29/gsc-receipt-summary.json",
+  "lastAttemptAt": "2026-11-28T23:16:36.441830+00:00",
   "latestChangedUrl": "https://fcgallery.wiki/gallery-levels/",
   "latestDeployment": "449a2ef1-b4d5-46e8-b329-63692b06979e",
   "latestChangedUrls": [
